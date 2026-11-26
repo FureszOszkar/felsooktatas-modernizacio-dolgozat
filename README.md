@@ -32,6 +32,7 @@ Two companion documents (in Hungarian, each with an English summary) look back a
 
 ## Megjegyzések
 
+- A dolgozat 2021-ben MI-eszközök nélkül készült. A README, a visszatekintés és az opponensi elemzés 2026-ban Claude segítségével.
 - A PDF a beadott dolgozat változatlan szövege, csak a hallgatói azonosítót vettem ki a címlapról.
 - Az 1. ábra a TAFE NSW *„Soft vs Hard skills”* tanulmányából származik, forrásmegjelöléssel, idézetként szerepel. Minden jog az eredeti kiadóé.
 - A kérdőív anonim volt, a dolgozatban csak összesített átlagok szerepelnek.
