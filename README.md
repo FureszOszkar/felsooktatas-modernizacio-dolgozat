@@ -3,7 +3,7 @@
 **Vállalatszimulációs oktatási szoftver tervezése** · szakdolgozat · Wekerle Sándor Üzleti Főiskola, gazdaságinformatikus BSc (Üzleti adatbányászat specializáció) · 2021
 Szerző: Gulyás Attila · Témavezető: Lengyel Zsolt
 
-📄 **[A dolgozat (PDF)](szakdolgozat.pdf)** · 🔁 **[Visszatekintés öt év után (2026)](RETROSPEKTIV.md)**
+📄 **[A dolgozat (PDF)](szakdolgozat.pdf)** · 🔍 **[Opponensi elemzés 2021-es mércével](ELEMZES-2021.md)** · 🔁 **[Visszatekintés öt év után (2026)](RETROSPEKTIV.md)**
 
 ---
 

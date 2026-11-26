@@ -1,6 +1,6 @@
 # Visszatekintés öt év után (2026)
 
-A dolgozatot 2021 őszén adtam be, a Covid második évében, egy évvel a ChatGPT megjelenése előtt. Ez a jegyzet nem javítja ki az eredeti szöveget. Azt nézi meg, mi állta ki az időt, mi nem, és mit csinálnék ma másképp.
+A dolgozatot 2021 őszén adtam be, a Covid második évében, egy évvel a ChatGPT megjelenése előtt. Ez a jegyzet nem javítja ki az eredeti szöveget. Azt nézi meg, mi állta ki az időt, mi nem, és mit csinálnék ma másképp. Hogy a dolgozat a saját korában mennyire állta meg a helyét, arról az [opponensi elemzés 2021-es mércével](ELEMZES-2021.md) szól.
 
 ---
 
