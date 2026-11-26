@@ -123,6 +123,46 @@ A dolgozat BSc-szinten **erős tervezési és követelményelemzési munka**, am
 
 ---
 
+## 7. Védés (2026)
+
+A szerző 2026-ban, a dolgozat közzététele után válaszolt a fenti kérdésekre. A válaszokat a szerző szavaival, kis szerkesztéssel közlöm, utánuk az opponensi értékelés következik.
+
+### 1. kérdés: kinek készül a profil?
+
+> **Szerző:** A profilozás csak eszköz lett volna, nem cél, így maga a profil senkinek nem készült volna. Mai eszemmel olyan szintre vinném, ami talán nem jelent akkora adatvédelmi kockázatot: konkrétumok nélkül 4–5 soft skill mutatóval kiegészíteni a bizonyítványt, főleg ha a hallgató is elfogadja. A hallgatói elfogadás az egész szimulációnál fontos tényező lett volna.
+
+**Értékelés:** ez a válasz erősebb, mint a dolgozat szövege. A négy-öt összesített mutató, konkrétumok nélkül, a hallgató beleegyezésével: ez adattakarékosság és célhoz kötöttség, pont az, ami a 2021-es követelményekből (SZ2-1, SZ2-5) hiányzott. Ha a dolgozatban ez áll, az adatvédelmi kritika (4.1) nagy része nem is merül fel.
+
+Két dolog nyitva marad:
+- **Mennyire önkéntes a beleegyezés?** Ha a szimuláció kötelező tantárgy része, a hallgató nem igazán mondhat nemet. Oktatási függőségi helyzetben a hozzájárulás a GDPR szerint gyenge jogalap. Kellene egy kiút: a hallgató részt vesz a szimulációban, de a bizonyítványára nem kér soft skill mutatót.
+- **Mit mér valójában a mutató?** A kockázat itt inkább a mérés érvényessége, nem az adatmennyiség. A naplókból mért „csapatmunka” könnyen az aktivitást jutalmazza: aki sokat ír a chaten, jobb pontot kap, mint aki csendben, de jól dolgozik. Bizonyítványra kerülve ez nagy tétű értékelés, amelyhez az AI Act szerint emberi felülvizsgálat és fellebbezési lehetőség kell, akármennyire összesített a mutató.
+
+### 2. kérdés: black-box és megértés
+
+> **Szerző:** A vállalati összefüggéseket a tanulmányaik adják. A szoftver pontos működése lett volna a black-box, hogy ne lehessen benne csalni.
+
+**Értékelés:** meggyőző pontosítás. A közgazdasági elvek átláthatók, csak a konkrét képlet rejtett, ahogy a vizsga megoldókulcsa is titkos, a tananyag nem. Ebben az olvasatban a 4.3 pontban leírt ellentmondás feloldódik.
+
+Két megjegyzés:
+- A dolgozat az SZ3-at nem így indokolja, hanem a Maximulation fejlesztőjének érvével (a döntéseknek legyen tétje). A csalás elleni indok erősebb, és a dolgozatba is bele kellett volna írni.
+- A rejtett képlet magában nem véd sokáig: sok kör után a hallgatók visszafejtik és megosztják egymással a működést. Időnként változó paraméterek és szerveroldali számítás kell mellé. A kör végi megbeszélés (miért esett a népszerűségi index) ezzel összefér, mert az okot mutatja meg, a képletet nem.
+
+### 3. kérdés: mi az egyedi elem?
+
+> **Szerző:** MI-alapú profilalkotás, teljes vállalati környezet szimulációja meetingekkel és vállalati levelezéssel, valamint közös, több vállalati szakterületen átívelő projektalapú munka.
+
+**Értékelés:** a kérdés egy elemet kért, a válasz hármat ad, ezt a védésen szóvá tenném. Tartalmilag viszont pontos. A legerősebb egyetlen válasz szerintem az lett volna, hogy **a piaci motor és a szimulált vállalati belső élet egy rendszerben működik**:
+- a gyakorlócégnek megvan a valódi levelezése és a munkaköri szerepei, de nincs automatikus piaca;
+- a szimulációs szoftvereknek megvan a piaci motorjuk, de nincs belső vállalati életük: se meeting, se levelezés, se szakterületeken átívelő projekt.
+
+A dolgozat terve a kettőt kötné össze. Az MI-alapú profilalkotás 2021-ben szintén újdonság volt, de eszköz, nem maga a termék, ahogy a szerző az első válaszában maga is megfogalmazta.
+
+### Összegzés
+
+A válaszok a dolgozat két leggyengébb pontját, az adatvédelmet és a black-box működést, érdemben megerősítik, a harmadik pedig pontosan megnevezi a rendszer újdonságát. A védésen ezek jó pontot értek volna.
+
+---
+
 ## English summary
 
-Read with 2021 knowledge, and keeping in mind that it was written entirely without AI tools, the thesis is a strong piece of business-analysis work for a BSc. It turns a self-identified problem into roughly 70 requirements, maps them to system components and plans a phased, MVP-like delivery. Several of its claims were ahead of their time: AI-assisted grading and teacher workload relief, the collapse of remote assessment, and treating correct answers from external sources as valid, a year before ChatGPT. A cross-course shared virtual company is a rare and pedagogically strong idea. Its weaknesses were visible even in 2021: a thin and partly non-academic literature base (practice firms, learning analytics and agent-based economics were missing), a privacy stance that relied on an unstated prediction instead of addressing GDPR and the April 2021 AI Act proposal, survey analysis limited to means, and a simulation engine whose formulas lack demand limits and contain several hand-editing errors. The thesis itself diagnosed the engine's instability, which counts in its favour.
+Read with 2021 knowledge, and keeping in mind that it was written entirely without AI tools, the thesis is a strong piece of business-analysis work for a BSc. It turns a self-identified problem into roughly 70 requirements, maps them to system components and plans a phased, MVP-like delivery. Several of its claims were ahead of their time: AI-assisted grading and teacher workload relief, the collapse of remote assessment, and treating correct answers from external sources as valid, a year before ChatGPT. A cross-course shared virtual company is a rare and pedagogically strong idea. Its weaknesses were visible even in 2021: a thin and partly non-academic literature base (practice firms, learning analytics and agent-based economics were missing), a privacy stance that relied on an unstated prediction instead of addressing GDPR and the April 2021 AI Act proposal, survey analysis limited to means, and a simulation engine whose formulas lack demand limits and contain several hand-editing errors. The thesis itself diagnosed the engine's instability, which counts in its favour. In a 2026 "defence" section the author answers the three examiner questions: profiling would be reduced to a few aggregated, consent-based soft-skill indicators, the black box hides only the implementation to prevent cheating, and the novelty is combining a market engine with a simulated corporate environment (meetings, mail, cross-department projects). These answers resolve much of the privacy and black-box criticism.
